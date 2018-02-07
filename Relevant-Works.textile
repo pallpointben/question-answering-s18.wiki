@@ -3,8 +3,8 @@
 ## "Results of the fifth edition of the BioASQ Challenge":http://www.aclweb.org/anthology/W17-2306
 
 * Baselines
-## "Learning to Answer Biomedical Questions: OAQA at BioASQ 4B":http://www.aclweb.org/anthology/W16-3104
 ## "OAQA at BioASQ 3B":http://ceur-ws.org/Vol-1391/114-CR.pdf
+## "Learning to Answer Biomedical Questions: OAQA at BioASQ 4B":http://www.aclweb.org/anthology/W16-3104
 ## "Tackling Biomedical Text Summarization: OAQA at BioASQ 5B":http://www.aclweb.org/anthology/W17-2307
 
 * Query Processing and Document Retrieval
