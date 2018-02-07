@@ -14,6 +14,7 @@
 
 * Answer Selection
 ## "Macquarie University at BioASQ 5b – Query-based Summarisation Techniques for Selecting the Ideal Answers":http://www.aclweb.org/anthology/W17-2308
+## "Neural Question Answering at BioASQ 5B":https://arxiv.org/pdf/1706.08568.pdf
 
 
 
