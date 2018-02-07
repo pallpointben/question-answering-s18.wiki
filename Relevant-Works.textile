@@ -1,20 +1,19 @@
-h1. Relevant Works
 
 * Overview
-"Results of the fifth edition of the BioASQ Challenge":http://www.aclweb.org/anthology/W17-2306
+## "Results of the fifth edition of the BioASQ Challenge":http://www.aclweb.org/anthology/W17-2306
 
 * Baselines
-"Learning to Answer Biomedical Questions: OAQA at BioASQ 4B":http://www.aclweb.org/anthology/W16-3104
-"OAQA at BioASQ 3B":http://ceur-ws.org/Vol-1391/114-CR.pdf
+## "Learning to Answer Biomedical Questions: OAQA at BioASQ 4B":http://www.aclweb.org/anthology/W16-3104
+## "OAQA at BioASQ 3B":http://ceur-ws.org/Vol-1391/114-CR.pdf
 
 * Query Processing and Document Retrieval
-"A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B":http://www.aclweb.org/anthology/W17-2348
+## "A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B":http://www.aclweb.org/anthology/W17-2348
 
 * Document Ranking
-"A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B":http://www.aclweb.org/anthology/W17-2348
+## "A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B":http://www.aclweb.org/anthology/W17-2348
 
 * Answer Selection
-"Macquarie University at BioASQ 5b – Query-based Summarisation Techniques for Selecting the Ideal Answers":http://www.aclweb.org/anthology/W17-2308
+## "Macquarie University at BioASQ 5b – Query-based Summarisation Techniques for Selecting the Ideal Answers":http://www.aclweb.org/anthology/W17-2308
 
 
 
