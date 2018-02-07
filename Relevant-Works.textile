@@ -5,16 +5,19 @@
 * Baselines
 ## "Learning to Answer Biomedical Questions: OAQA at BioASQ 4B":http://www.aclweb.org/anthology/W16-3104
 ## "OAQA at BioASQ 3B":http://ceur-ws.org/Vol-1391/114-CR.pdf
+## "Tackling Biomedical Text Summarization: OAQA at BioASQ 5B":http://www.aclweb.org/anthology/W17-2307
 
 * Query Processing and Document Retrieval
 ## "A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B":http://www.aclweb.org/anthology/W17-2348
 
 * Document Ranking
 ## "A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B":http://www.aclweb.org/anthology/W17-2348
+## "Biomedical Question Answering via Weighted Neural Network Passage Retrieval":https://arxiv.org/pdf/1801.02832.pdf
 
 * Answer Selection
 ## "Macquarie University at BioASQ 5b – Query-based Summarisation Techniques for Selecting the Ideal Answers":http://www.aclweb.org/anthology/W17-2308
 ## "Neural Question Answering at BioASQ 5B":https://arxiv.org/pdf/1706.08568.pdf
+## "Making Neural QA as Simple as Possible but not Simpler (FastQA)":https://arxiv.org/pdf/1703.04816.pdf
 
 
 
