@@ -10,6 +10,9 @@ h1. Relevant Works
 * Query Processing and Document Retrieval
 "A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B":http://www.aclweb.org/anthology/W17-2348
 
+* Document Ranking
+"A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB PRIR at BioASQ 2017 Task 5B":http://www.aclweb.org/anthology/W17-2348
+
 * Answer Selection
 "Macquarie University at BioASQ 5b – Query-based Summarisation Techniques for Selecting the Ideal Answers":http://www.aclweb.org/anthology/W17-2308
 
